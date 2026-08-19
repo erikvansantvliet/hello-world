@@ -15,3 +15,5 @@ And 1.3 after staging.
 sub-van-1.3
 
 sub van test-branch
+
+sub-van-1.3
